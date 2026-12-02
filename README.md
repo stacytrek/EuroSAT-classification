@@ -2,8 +2,6 @@
 
 Лабораторна робота: порівняння Random Forest, невеликої CNN з нуля та попередньо навченої ConvNeXt-Tiny на датасеті EuroSAT (RGB, 64x64, 10 класів, 27 000 знімків).
 
-Повний звіт: `report/Zvit_EuroSAT.docx` (та `.pdf`).
-
 ## Структура
 
 | Файл / папка | Призначення |
@@ -14,8 +12,6 @@
 | `compare.py` | зведена таблиця, графіки порівняння, матриці помилок |
 | `extra_analysis.py` | криві навчання, accuracy по seed, precision/recall по класах |
 | `colab/eurosat_colab.ipynb` | блокнот для запуску в Google Colab (GPU T4) |
-| `results/` | результати запуску, описаного у звіті (5 seed) |
-| `report/` | звіт (.docx, .pdf) |
 | `requirements.txt` | залежності (версії не зафіксовані) |
 
 ## Запуск
